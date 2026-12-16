@@ -24,7 +24,7 @@ All tokens live in `assets/css/site.css` under `:root`.
 | `--accent-night` | #ff2d55 | Links and accents on dark grounds (the existing Maxcren red) | 5.76:1 on black |
 | Gradient | #ff2d55 → #ff9f5a | Display type on black only (one phrase per hero), featured plan border | 5.76:1+ on black |
 
-The accent marks things you can do, plus small eyebrows. It is never used for decoration.
+The accent marks things you can do, plus small eyebrows. The gradient is the only decorative use: one phrase per dark hero, the hero glow and the featured plan border.
 
 ## Type: Inter variable (already self-hosted on maxcren.com), fluid from 320px to 1440px
 | Token | Size | Weight / tracking |
@@ -46,4 +46,4 @@ The accent marks things you can do, plus small eyebrows. It is never used for de
 One easing curve, `cubic-bezier(.28,.11,.32,1)`, at 600ms (reveal) or 200ms (controls). Reveal animates only opacity and transform, so layout shift stays at 0. The hero waveform "settles" once. Everything is off under `prefers-reduced-motion`.
 
 ## Components (used only by the six pages)
-Nav (sticky, blurred, mobile sheet) · Hero · Buttons (primary pill, secondary outline, link with chevron) · Tile · Plan card (featured = 2px ink border) · Facts strip · Steps (numbered 01–04) · Promises (two-column statements) · Demo player (the real waveform of each track, drawn from the audio, fills in red as it plays; click to seek; native `<audio>` without JS) · Local nav · Glow hero · Comparison table (scrolls inside its own box on mobile) · FAQ accordion (`<details>`) · Filter chips and search · Night band · Mount (a marked slot where the existing live form goes) · Footer.
+Nav (sticky, blurred, mobile sheet) · Hero · Buttons (primary pill, secondary outline, link with chevron) · Tile · Plan card (featured = gradient border + soft red shadow) · Facts strip · Steps (numbered 01–04) · Promises (two-column statements) · Demo player (the real waveform of each track, drawn from the audio, fills in red as it plays; click to seek; native `<audio>` without JS) · Local nav · Glow hero · Comparison table (scrolls inside its own box on mobile) · FAQ accordion (`<details>`) · Filter chips and search · Night band · Mount (a marked slot where the existing live form goes) · Footer.
