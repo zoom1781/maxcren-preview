@@ -1,6 +1,8 @@
 # Design system: "Finished."
 
-**Direction.** The product is a sound, so the page stays quiet. Big statements, short lines, white space, then audio. Every band makes one claim, shows its evidence, and ends with one action. The voice is first person and singular, and every number is read from the live site.
+**Direction.** Apple "Pro" product page: black, cinematic heroes with a soft red glow and a faint grid; white headline type fading to grey, with one phrase in a red-to-amber gradient; a dark glass global nav and a sticky local nav (page name + Book button) on the two service pages. Then the page turns to white for detail and stays quiet.
+
+The product is a sound, so the page stays quiet. Big statements, short lines, white space, then audio. Every band makes one claim, shows its evidence, and ends with one action. The voice is first person and singular, and every number is read from the live site.
 
 **Persuasion without hype.** People buy because the risk feels low and the result feels close:
 1. Promise the outcome: "Your song, finished."
@@ -19,16 +21,17 @@ All tokens live in `assets/css/site.css` under `:root`.
 | `--paper` / `--paper-2` | #fff / #f5f5f7 | Section grounds, alternating | |
 | `--night` / `--night-2` | #000 / #161617 | Listening bands, the sample offer | |
 | `--accent` | #d70f3d | Actions and links on light grounds | 5.22:1 on white |
-| `--accent-night` | #ff2d55 | Actions on dark grounds (the existing Maxcren red) | 5.76:1 on black |
+| `--accent-night` | #ff2d55 | Links and accents on dark grounds (the existing Maxcren red) | 5.76:1 on black |
+| Gradient | #ff2d55 → #ff9f5a | Display type on black only (one phrase per hero), featured plan border | 5.76:1+ on black |
 
 The accent marks things you can do, plus small eyebrows. It is never used for decoration.
 
 ## Type: Inter variable (already self-hosted on maxcren.com), fluid from 320px to 1440px
 | Token | Size | Weight / tracking |
 |---|---|---|
-| `--t-display` | 48 → 104px | 700 / -0.035em, one per page |
-| `--t-h1` | 40 → 80px | 700 / -0.03em |
-| `--t-h2` | 32 → 56px | 700 / -0.025em, one per band |
+| `--t-display` | 48 → 104px | 600 / -0.04em, one per page |
+| `--t-h1` | 40 → 80px | 600 / -0.035em |
+| `--t-h2` | 32 → 56px | 600 / -0.03em, one per band |
 | `--t-h3` | 22 → 28px | 600 |
 | `--t-lead` | 19 → 24px | 500, secondary color |
 | `--t-body` | 17px | 400, line height 1.47 |
@@ -43,4 +46,4 @@ The accent marks things you can do, plus small eyebrows. It is never used for de
 One easing curve, `cubic-bezier(.28,.11,.32,1)`, at 600ms (reveal) or 200ms (controls). Reveal animates only opacity and transform, so layout shift stays at 0. The hero waveform "settles" once. Everything is off under `prefers-reduced-motion`.
 
 ## Components (used only by the six pages)
-Nav (sticky, blurred, mobile sheet) · Hero · Buttons (primary pill, secondary outline, link with chevron) · Tile · Plan card (featured = 2px ink border) · Facts strip · Steps (numbered 01–04) · Promises (two-column statements) · Demo player (custom controls over native `<audio>`, falls back to native without JS) · Comparison table (scrolls inside its own box on mobile) · FAQ accordion (`<details>`) · Filter chips and search · Night band · Mount (a marked slot where the existing live form goes) · Footer.
+Nav (sticky, blurred, mobile sheet) · Hero · Buttons (primary pill, secondary outline, link with chevron) · Tile · Plan card (featured = 2px ink border) · Facts strip · Steps (numbered 01–04) · Promises (two-column statements) · Demo player (the real waveform of each track, drawn from the audio, fills in red as it plays; click to seek; native `<audio>` without JS) · Local nav · Glow hero · Comparison table (scrolls inside its own box on mobile) · FAQ accordion (`<details>`) · Filter chips and search · Night band · Mount (a marked slot where the existing live form goes) · Footer.

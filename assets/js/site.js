@@ -46,11 +46,16 @@
   demos.forEach(function (demo) {
     var audio = demo.querySelector("audio");
     var btn = demo.querySelector(".demo-play");
-    var bar = demo.querySelector(".demo-bar");
-    if (!audio || !btn || !bar) return;
-    var range = bar.querySelector("input");
-    var cur = bar.querySelector(".cur");
-    var dur = bar.querySelector(".dur");
+    var wave = demo.querySelector(".demo-wave");
+    if (!audio || !btn || !wave) return;
+    var range = wave.querySelector("input");
+    var fill = wave.querySelector(".wf");
+    var cur = demo.querySelector(".cur");
+    var dur = demo.querySelector(".dur");
+    var paint = function () {
+      var pct = audio.duration ? (audio.currentTime / audio.duration) * 100 : 0;
+      fill.style.clipPath = "inset(0 " + (100 - pct).toFixed(2) + "% 0 0)";
+    };
     var title = demo.querySelector(".demo-title").textContent;
 
     btn.addEventListener("click", function () {
@@ -67,12 +72,17 @@
     audio.addEventListener("timeupdate", function () {
       range.value = audio.currentTime;
       cur.textContent = fmt(audio.currentTime);
+      paint();
       range.setAttribute("aria-valuetext", fmt(audio.currentTime) + " of " + fmt(audio.duration));
     });
-    audio.addEventListener("ended", function () { audio.currentTime = 0; });
+    audio.addEventListener("ended", function () { audio.currentTime = 0; paint(); });
     range.addEventListener("input", function () {
-      if (audio.readyState === 0) audio.load();
-      audio.currentTime = Number(range.value);
+      var seek = function () { audio.currentTime = Number(range.value) * (audio.duration ? 1 : 0); paint(); };
+      if (audio.readyState === 0) {
+        var target = Number(range.value) / Number(range.max || 100);
+        audio.addEventListener("loadedmetadata", function once() { audio.removeEventListener("loadedmetadata", once); audio.currentTime = target * audio.duration; paint(); });
+        audio.load();
+      } else { seek(); }
     });
   });
 
