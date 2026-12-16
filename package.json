@@ -1,0 +1,12 @@
+{
+  "name": "maxcren-preview",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Redesign preview of six maxcren.com pages. Static HTML/CSS/JS.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED"
+}

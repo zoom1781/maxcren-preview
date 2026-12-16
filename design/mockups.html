@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maxcren preview — annotated mockups</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+body{background:#f5f5f7}
+.top{padding:64px var(--gutter) 24px;max-width:1500px;margin:0 auto}
+.top p{color:var(--ink-2);max-width:46rem;margin-top:12px}
+.top nav{display:flex;flex-wrap:wrap;gap:16px;margin-top:20px}
+.page{max-width:1500px;margin:0 auto;padding:48px var(--gutter);border-top:1px solid var(--line)}
+.page header{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:24px}
+.page h2{font-size:var(--t-h2);letter-spacing:-.025em}
+.cols{display:grid;grid-template-columns:minmax(0,900px) 220px minmax(16rem,1fr);gap:24px;align-items:start}
+figure img{width:100%;border-radius:12px;box-shadow:0 2px 20px rgba(0,0,0,.08);background:#fff}
+figcaption{font-size:13px;color:var(--ink-2);margin-top:8px}
+.d,.m{max-height:1400px;overflow:auto;border-radius:12px}
+.notes{position:sticky;top:72px;counter-reset:n;list-style:none;padding:0;margin:0}
+.notes li{counter-increment:n;padding:12px 0 12px 40px;position:relative;border-top:1px solid var(--line);font-size:15px}
+.notes li::before{content:counter(n);position:absolute;left:0;top:12px;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-size:13px;font-weight:600;display:grid;place-items:center}
+@media (max-width:1100px){.cols{grid-template-columns:1fr} .m{max-width:390px} .notes{position:static}}
+</style></head><body>
+<div class="top">
+  <p class="eyebrow">Maxcren preview · design board</p>
+  <h1 class="h1">Annotated mockups</h1>
+  <p>Captures of the six built pages (reduced motion, final state). Numbered notes follow each page from top to bottom. Read with <a href="CRITIQUE.md">CRITIQUE.md</a> and <a href="SYSTEM.md">SYSTEM.md</a>. Every price, turnaround time and claim was read from maxcren.com on 2026-12-16.</p>
+  <nav><a href="#index">Home</a><a href="#mixing-mastering">Mixing & mastering</a><a href="#copyright">Copyright filing</a><a href="#articles">Articles</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
+</div>
+<section class="page" id="index">
+  <header><h2>Home</h2><a href="../index.html">Open live preview →</a></header>
+  <div class="cols">
+    <figure class="d"><img src="screens/index-desktop.jpg" alt="Home, desktop at 1440px" loading="lazy"><figcaption>Desktop · 1440px</figcaption></figure>
+    <figure class="m"><img src="screens/index-mobile.jpg" alt="Home, mobile at 390px" loading="lazy"><figcaption>Mobile · 390px</figcaption></figure>
+    <ol class="notes"><li>One promise, set at display size: “Your song, finished.” The H1 is a statement, not the company name.</li><li>The primary action is the risk-free one (free 30-second sample). Pricing is the second action, and all three prices from the live site sit directly underneath.</li><li>Waveform: decorative SVG with a fixed aspect ratio, so it causes no layout shift. The master side keeps the song's shape. It is fuller, not just louder.</li><li>Listening is the second band. The black ground signals “put on headphones”. Custom players, one playing at a time.</li><li>Three services as three equal tiles. Each has a price, one sentence and one action, in place of four repeated comparison blocks.</li><li>“What you can count on”: six first-person promises, every one taken from live copy (2–4 days stays labelled as an estimate).</li><li>Free-sample band, then a closing line taken from the live About page.</li></ol>
+  </div>
+</section><section class="page" id="mixing-mastering">
+  <header><h2>Mixing & mastering</h2><a href="../mixing-mastering.html">Open live preview →</a></header>
+  <div class="cols">
+    <figure class="d"><img src="screens/mixing-mastering-desktop.jpg" alt="Mixing & mastering, desktop at 1440px" loading="lazy"><figcaption>Desktop · 1440px</figcaption></figure>
+    <figure class="m"><img src="screens/mixing-mastering-mobile.jpg" alt="Mixing & mastering, mobile at 390px" loading="lazy"><figcaption>Mobile · 390px</figcaption></figure>
+    <ol class="notes"><li>Headline built from the live line “The goal is a finished record, not just a louder file.”</li><li>Facts strip: $49, $99, 2–4 business days, 20% off. These are the numbers people scan for, all read from the live page.</li><li>“Which one does your song need?” Two choices side by side, with EP/album as a full-width third option.</li><li>Demos added here. The live page has none.</li><li>Packages: Mix + Master gets a 2px ink border and a factual tag (“Mix and master included”). There is no “most popular” label, because no data was supplied for it.</li><li>Comparison and delivery-format tables: the fine print lives here, once.</li><li>“You work with me.” Caedmon named in the first person.</li><li>#submission-form: a marked mount where the existing live form goes unchanged.</li></ol>
+  </div>
+</section><section class="page" id="copyright">
+  <header><h2>Copyright filing</h2><a href="../copyright.html">Open live preview →</a></header>
+  <div class="cols">
+    <figure class="d"><img src="screens/copyright-desktop.jpg" alt="Copyright filing, desktop at 1440px" loading="lazy"><figcaption>Desktop · 1440px</figcaption></figure>
+    <figure class="m"><img src="screens/copyright-mobile.jpg" alt="Copyright filing, mobile at 390px" loading="lazy"><figcaption>Mobile · 390px</figcaption></figure>
+    <ol class="notes"><li>Hero claim plus four trust markers from the live page (reviewed before filing, electronic filing, fee included, dashboard).</li><li>Facts: $79, approval first, 1–10 tracks, ~3.4 months. The Office average is footnoted to copyright.gov, as on live.</li><li>“Why register”: public record, statutory damages (17 U.S.C. §504(c)(2), linked), filed correctly.</li><li>Basic / Standard / Premium with each live inclusion. The government fee note sits once, below the cards.</li><li>Combined-filing questions on a black band. The interactive checker stays live (mount + link).</li><li>Comparison table, eight FAQs, then the #registration-form mount, with the not-a-law-firm disclaimer at the end.</li></ol>
+  </div>
+</section><section class="page" id="articles">
+  <header><h2>Articles</h2><a href="../articles.html">Open live preview →</a></header>
+  <div class="cols">
+    <figure class="d"><img src="screens/articles-desktop.jpg" alt="Articles, desktop at 1440px" loading="lazy"><figcaption>Desktop · 1440px</figcaption></figure>
+    <figure class="m"><img src="screens/articles-mobile.jpg" alt="Articles, mobile at 390px" loading="lazy"><figcaption>Mobile · 390px</figcaption></figure>
+    <ol class="notes"><li>Left-aligned editorial hero, which suits reading better than a centered sales hero.</li><li>Topic chips filter all nine live articles client-side. The result count is announced to screen readers.</li><li>The latest article is featured on black, full width. The other cards have equal height.</li><li>Newsletter: the live form mounts here unchanged.</li><li>Closing call to action: “Done reading? Hear your own song mastered.”</li></ol>
+  </div>
+</section><section class="page" id="about">
+  <header><h2>About</h2><a href="../about.html">Open live preview →</a></header>
+  <div class="cols">
+    <figure class="d"><img src="screens/about-desktop.jpg" alt="About, desktop at 1440px" loading="lazy"><figcaption>Desktop · 1440px</figcaption></figure>
+    <figure class="m"><img src="screens/about-mobile.jpg" alt="About, mobile at 390px" loading="lazy"><figcaption>Mobile · 390px</figcaption></figure>
+    <ol class="notes"><li>Live headline converted to singular: “Your song is almost done. I help finish it.”</li><li>“One person. Every song.” Name, role and the “small on purpose” line.</li><li>The live page's three questions, answered in three tiles.</li><li>Three service write-ups in a two-column editorial layout. Each ends with a single action.</li><li>“Straight answers. Boring pricing.” Four commitments taken from the live “What to expect” section.</li></ol>
+  </div>
+</section><section class="page" id="faq">
+  <header><h2>FAQ</h2><a href="../faq.html">Open live preview →</a></header>
+  <div class="cols">
+    <figure class="d"><img src="screens/faq-desktop.jpg" alt="FAQ, desktop at 1440px" loading="lazy"><figcaption>Desktop · 1440px</figcaption></figure>
+    <figure class="m"><img src="screens/faq-mobile.jpg" alt="FAQ, mobile at 390px" loading="lazy"><figcaption>Mobile · 390px</figcaption></figure>
+    <ol class="notes"><li>The search field filters 11 questions live, opens matches and hides empty groups.</li><li>Grouped by buyer concern: choosing, timing, files, payment, copyright.</li><li>Native &lt;details&gt; accordions: keyboard and screen-reader friendly, and they work without JS.</li><li>No-results state says “Email me and I'll answer directly.”</li><li>Closing band sends people to the free sample.</li></ol>
+  </div>
+</section>
+</body></html>
